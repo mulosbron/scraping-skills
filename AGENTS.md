@@ -1,6 +1,6 @@
 # Web Scraping, Crawling & Extraction Skills
 
-A standardized collection of **40 skills** for extracting structured data, Markdown/LLM context, media, and feeds across HTTP APIs, headless browsers, Rust/Go/Python crawlers, Apify Actors, and social/media platforms.
+A standardized collection of **42 skills** for extracting structured data, Markdown/LLM context, media, and feeds across HTTP APIs, headless browsers, Rust/Go/Python crawlers, Apify Actors, and social/media platforms.
 
 ## Skills
 
@@ -59,6 +59,8 @@ A standardized collection of **40 skills** for extracting structured data, Markd
 | `skills/web-media-getter/SKILL.md` | Querying free stock/archival/GIF media APIs with license metadata and downloads. |
 | `skills/researchclaw/SKILL.md` | Local-first AI Research OS (`ResearchClaw`) combining arXiv/Semantic Scholar paper search, URL/browser extraction, BibTeX/LaTeX tools, and MCP. |
 | `skills/papers-skill/SKILL.md` | Lightweight Python CLI (`scripts/papers.py`) for Semantic Scholar search, citations, arXiv PDF downloads, and PyMuPDF text extraction. |
+| `skills/ai-news-researcher/SKILL.md` | Latest AI releases/keynotes from the web -> ready-to-film YouTube and livestream angles. |
+| `skills/browser-agent-operator/SKILL.md` | Safe playbook + prompt templates for Browser Agent / Computer Use (Docs drafting, WordPress, inbox triage, forms). |
 
 ## How to work
 
