@@ -73,3 +73,7 @@ A standardized collection of **42 skills** for extracting structured data, Markd
 - Only access publicly available or explicitly authorized resources; respect `robots.txt`, rate limits, and Terms of Service.
 - Never solve, bypass, or defeat CAPTCHAs, anti-bot verification gates (Cloudflare Turnstile, reCAPTCHA, hCaptcha, etc.), paywalls, or authentication controls.
 - Clean up temporary HTML/Markdown dumps after reading and never log or commit API keys, proxy credentials, or cookies.
+
+## Local files and publishing
+
+Keep credentials, caches, generated output, and downloaded assets out of commits. Before using a missing asset, follow the source and revision recorded in the skill or package documentation. Store downloads in the documented ignored location.

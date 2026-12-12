@@ -7,3 +7,22 @@ node_modules/
 .env
 .DS_Store
 Thumbs.db
+
+# Local work and generated output
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.log
+*.tmp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+.local-assets/
+
+# Local Scrapling probes
+/skills/scrapling/probe_*.py
+/skills/scrapling/test_uesp.py
